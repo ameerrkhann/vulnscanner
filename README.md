@@ -79,7 +79,7 @@ sudo dnf install nmap      # RHEL / Fedora
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/vulnscanner.git
+git clone https://github.com/ameerrkhann/vulnscanner.git
 cd vulnscanner
 
 # 2. Create and activate a virtual environment
