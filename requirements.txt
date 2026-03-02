@@ -1,0 +1,11 @@
+# Core dependencies
+requests>=2.31.0
+python-nmap>=0.7.1
+
+# Optional: simplified NVD API wrapper (handles pagination & rate limiting)
+# nvdlib>=0.7.5
+
+# Optional extras
+# fpdf2>=2.7.6        # PDF report generation
+# colorama>=0.4.6     # Coloured terminal output (Windows compatibility)
+streamlit>=1.35.0     # Web UI dashboard (app.py)
